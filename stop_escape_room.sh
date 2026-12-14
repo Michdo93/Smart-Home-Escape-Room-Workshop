@@ -1,4 +1,6 @@
 #!/bin/bash
+export VIRTUAL_ENV="$HOME/.venvs/escape-room"
+export PATH="$HOME/.venvs/escape-room/bin:$PATH"
 
 NODE_RED_PROCESS="node-red"
 PYTHON_SCRIPT="/home/$USER/Smart-Home-Escape-Room-Workshop/Python/Laptop/stop_escape_room.py"

@@ -1,4 +1,6 @@
 #!/bin/bash
+export VIRTUAL_ENV="$HOME/.venvs/escape-room"
+export PATH="$HOME/.venvs/escape-room/bin:$PATH"
 
 NODE_RED_PROCESS="/home/$USER/.nvm/versions/node/v16.13.2/bin/node-red"
 NODE_RED_SCRIPT="/home/$USER/Smart-Home-Escape-Room-Workshop/start_node_red.sh"

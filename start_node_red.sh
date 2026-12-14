@@ -1,4 +1,6 @@
 #!/usr/bin/bash
+export VIRTUAL_ENV="$HOME/.venvs/escape-room"
+export PATH="$HOME/.venvs/escape-room/bin:$PATH"
 host="192.168.0.5"
 port=8080
 
