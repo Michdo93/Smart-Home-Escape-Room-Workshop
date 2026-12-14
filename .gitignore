@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Runtime files
+*.log
+*.pid
+Python/Laptop/PID/*.lock
+
+# Node.js
+node_modules/
+
+# Temporary files
+*.tmp
+*.swp
+*~
+
+# IDE
+.vs/
+
+# Environment variables
+.env
+.env.local
